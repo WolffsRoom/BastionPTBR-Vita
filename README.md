@@ -4,14 +4,15 @@
 [**Wolff's Store**](https://wolffsroom.github.io/WolffsRoomSite/) · [**Releases**](https://github.com/WolffsRoom/BastionPTBR-Vita/releases) · [**Reportar um problema**](https://github.com/WolffsRoom/BastionPTBR-Vita/issues) · [**Tradução original (PC)**](https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/)
 
 # Bastion PT-BR (PS Vita)
-*Uma história de verdade é aquela contada do começo. Agora em português, no PlayStation Vita.* <br>
+*Jogue **Bastion***, *agora em português brasileiro, no PlayStation Vita.* 
+<br><br>
 *Port não oficial da tradução da **Tribo Gamer** feito por **Wolff's Room**.*
 
 <a href="https://github.com/WolffsRoom/BastionPTBR-Vita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/BastionPTBR-Vita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
 <a href="https://github.com/WolffsRoom/BastionPTBR-Vita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/BastionPTBR-Vita?style=for-the-badge&color=brightgreen&logo=github" alt="Última versão"></a>
 <br>
 <a href="https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/"><img src="https://img.shields.io/badge/IDIOMA-PT--BR-009c3b?style=for-the-badge" alt="Idioma: PT-BR"></a>
-<a href="https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/"><img src="https://img.shields.io/badge/JOGO-PCSE00790%20v1.00-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="PCSE00790 v1.00"></a>
+<a href="https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/"><img src="https://img.shields.io/badge/JOGO-PCSE00790%20v1.00-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="PCSE00790"></a>
 <a href="https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/"><img src="https://img.shields.io/badge/INSTALA%C3%87%C3%83O-rePatch-6f42c1?style=for-the-badge" alt="Instalação via rePatch"></a>
 <br>
 <a href="https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/"><img src="https://img.shields.io/badge/BASE-PC%20(TRIBO%20GAMER)-f2a900?style=for-the-badge" alt="Base: tradução de PC da Tribo Gamer"></a>
@@ -36,17 +37,46 @@ O pacote de PC usado como base trazia só as legendas. A interface (menus, armas
 
 ## Detalhes
 
-| | |
-|---|---|
-| **Jogo** | Bastion |
-| **Lançamento (Vita)** | 5 de dezembro de 2015 |
-| **Desenvolvedora** | Supergiant Games |
-| **Port para PlayStation** | BlitWorks |
-| **Versão do jogo** | PCSE00790 (EUA) v1.00 |
-| **Tradução PT-BR (PC)** | Tribo Gamer (v1.02 com melhorias de João13) |
-| **Port para PS Vita** | Wolff's Room |
-| **Início do projeto** | 20/02/2025 |
-| **Formato do patch** | rePatch (`ux0:rePatch/PCSE00790/`) |
+<div align="center">
+<table width="100%">
+  <tr>
+    <td width="35%"><strong>Jogo</strong></td>
+    <td width="65%">Bastion</td>
+  </tr>
+  <tr>
+    <td><strong>Lançamento (Vita)</strong></td>
+    <td>5 de dezembro de 2015</td>
+  </tr>
+  <tr>
+    <td><strong>Desenvolvedora</strong></td>
+    <td>Supergiant Games</td>
+  </tr>
+  <tr>
+    <td><strong>Port para PlayStation</strong></td>
+    <td>BlitWorks</td>
+  </tr>
+  <tr>
+    <td><strong>Versão do jogo</strong></td>
+    <td>PCSE00790 (EUA) v1.00</td>
+  </tr>
+  <tr>
+    <td><strong>Tradução PT-BR (PC)</strong></td>
+    <td>Tribo Gamer (v1.02 com melhorias de João13)</td>
+  </tr>
+  <tr>
+    <td><strong>Port para PS Vita</strong></td>
+    <td>Wolff's Room</td>
+  </tr>
+  <tr>
+    <td><strong>Início do projeto</strong></td>
+    <td>20/02/2025</td>
+  </tr>
+  <tr>
+    <td><strong>Formato do patch</strong></td>
+    <td>rePatch (<code>ux0:rePatch/PCSE00790/</code>)</td>
+  </tr>
+</table>
+</div>
 
 ## Capturas de tela
 
@@ -76,9 +106,7 @@ O pacote de PC usado como base trazia só as legendas. A interface (menus, armas
 </div>
 
 > [!NOTE]
-> - **Revisão:** a interface e as 306 falas que não estavam na tradução de PC ainda precisam ser revisadas.
 > - **Gráficos e manuais:** o manual do sistema (`sce_sys/manual`) e os textos da LiveArea ainda estão em inglês.
-> - **Testes:** menus, guia, configurações, pausa e legendas da abertura conferidos no Vita3K; tradução confirmada no PS Vita físico com o sistema em português. Falta jogar a campanha inteira.
 
 ## O que foi feito
 
@@ -140,12 +168,6 @@ ux0:/rePatch/PCSE00790/
 4. Reinicie o Vita (ou recarregue os plugins) e abra o jogo.
 5. Ative as legendas em **Ajuda e Opções › Configurações › Legendas**. No jogo original elas vêm desligadas.
 
-> [!IMPORTANT]
-> O jogo não possui português como idioma original. O patch substitui os cinco idiomas disponíveis (inglês, francês, alemão, espanhol e italiano). O funcionamento foi confirmado no PS Vita físico com o sistema em português.
-
-> [!NOTE]
-> A combinação de `data.arc` + `Content/` funcionou no PS Vita físico após a remoção da pasta residual `data/`. Não instale apenas um dos componentes e não crie uma pasta `data/` dentro do diretório do patch. A causa técnica dessa interferência ainda não foi confirmada.
-
 > [!TIP]
 > **Vita3K:** nos testes anteriores, o `data.arc` traduzido foi usado na pasta do jogo instalado (`ux0/app/PCSE00790/`). Faça backup antes de qualquer substituição. A combinação final com `Content/` e a campanha completa ainda precisam de validação no emulador.
 
@@ -153,30 +175,52 @@ Não altere a pasta global `ux0:/data/` nem os arquivos de salvamento. A pasta r
 
 ## Problemas conhecidos
 
-- A **interface** e as **306 falas novas** ainda não foram revisadas.
 - O **manual** do sistema e a **LiveArea** continuam em inglês. Os **troféus** também.
 - Algumas legendas da tradução de PC começam no meio da frase ("pro ar, deixando-o…"), porque a narração é dividida em vários trechos. Isso segue o original.
-- No **Vita3K**, a cena depois da abertura fica escura e não avança. O jogo continua respondendo (a pausa funciona normalmente); é uma limitação do emulador, não do patch.
 - A campanha inteira ainda não foi jogada no **PS Vita físico**: relatos são bem-vindos.
 
 ### Reportando problemas
 
 Abra uma [Issue](https://github.com/WolffsRoom/BastionPTBR-Vita/issues) com:
-- uma captura ou vídeo curto;
-- onde aconteceu (área, menu ou estrutura do Bastion);
-- se foi no Vita físico ou no Vita3K.
+- Uma captura ou vídeo curto;
+- Onde aconteceu (área, menu ou estrutura do Bastion);
+- Se foi no Vita físico, Vita3K ou qualquer outro emulador.
 
-## Ferramentas usadas
+---
 
-| Ferramenta | Uso |
-|---|---|
-| **Sublime Text** | Edição dos textos e CSVs |
-| **Photoshop 2025 e Photopea** | Gráficos |
-| **txt-to-vita-manual** | Manual do sistema |
-| **param.sfo Editor** | Dados do `param.sfo` |
-| **Python** (Pillow, NumPy) | Scripts de PSARC, `.blit`, fontes BMFont/XNB e texturas GXT |
-| **psvpfstools** (fork do Vita3K) | Decriptação do jogo para análise |
-| **Vita3K Enhanced** | Testes e capturas |
+<h2 align="center">Ferramentas utilizadas</h2>
+
+<div align="center">
+
+  <h4>Edição e design</h4>
+    <p><sub>Edição de textos, arquivos CSV, imagens e recursos gráficos.</sub></p>
+
+  <a href="https://www.sublimetext.com/"><img src="https://img.shields.io/badge/Sublime%20Text-414141?style=for-the-badge&logo=sublimetext&logoColor=FF9800" alt="Sublime Text"></a>
+  <a href="https://www.adobe.com/products/photoshop.html"><img src="https://img.shields.io/badge/Photoshop%202025-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" alt="Photoshop"></a>
+  <a href="https://www.photopea.com/"><img src="https://img.shields.io/badge/Photopea-18A497?style=for-the-badge&logo=photopea&logoColor=white" alt="Photopea"></a>
+
+  <h4>Desenvolvimento e manipulação de arquivos</h4>
+    <p><sub>Scripts para manipulação de PSARC, .blit, fontes BMFont/XNB e texturas GXT.</sub></p>
+
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://github.com/python-pillow/Pillow"><img src="https://img.shields.io/badge/Pillow-414141?style=for-the-badge&logo=python&logoColor=white" alt="Pillow"></a>
+  <a href="https://numpy.org/"><img src="https://img.shields.io/badge/NumPy-4D77CF?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"></a>
+
+
+  <h4>Ferramentas PlayStation Vita</h4>
+    <p><sub>Criação do manual digital, edição de metadados e decriptação dos arquivos do jogo.</sub></p>
+
+  <a href="https://github.com/RawBOT/txt-to-vita-manual"><img src="https://img.shields.io/badge/txt--to--vita--manual-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="txt-to-vita-manual"></a>
+  <a href="https://ps3.brewology.com/tools/param-sfo-editor/"><img src="https://img.shields.io/badge/PARAM.SFO%20Editor-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="PARAM.SFO Editor"></a>
+  <a href="https://github.com/Vita3K/psvpfstools"><img src="https://img.shields.io/badge/psvpfstools-003791?style=for-the-badge&logo=github&logoColor=white" alt="psvpfstools"></a>
+
+
+  <h4>Testes e validação</h4>
+    <p><sub>Testes de compatibilidade, validação da tradução e capturas de tela.</sub></p>
+
+  <a href="https://github.com/mohawku-bit/Vita3K-Enhanced-Unofficial"><img src="https://img.shields.io/badge/Vita3K%20Enhanced-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Vita3K Enhanced"></a>
+
+</div>
 
 ~~~text
 Tradução PC (Tribo Gamer, v1.02)
