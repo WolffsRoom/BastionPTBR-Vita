@@ -1,5 +1,5 @@
 <div align="center">
-    <a href="assets/banner.png"><img src="assets/banner.png" alt="Bastion PT-BR para PS Vita" width="900"></a>
+    <a href="assets/PSVita_Screen.png"><img src="assets/banner.png" alt="Bastion PT-BR para PS Vita" width="900"></a>
 
 [**Wolff's Store**](https://wolffsroom.github.io/WolffsRoomSite/) · [**Releases**](https://github.com/WolffsRoom/BastionPTBR-Vita/releases) · [**Reportar um problema**](https://github.com/WolffsRoom/BastionPTBR-Vita/issues) · [**Tradução original (PC)**](https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/)
 
