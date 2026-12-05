@@ -10,13 +10,13 @@
 <a href="https://github.com/WolffsRoom/BastionPTBR-Vita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/BastionPTBR-Vita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
 <a href="https://github.com/WolffsRoom/BastionPTBR-Vita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/BastionPTBR-Vita?style=for-the-badge&color=brightgreen&logo=github" alt="Última versão"></a>
 <br>
-<img src="https://img.shields.io/badge/IDIOMA-PT--BR-009c3b?style=for-the-badge" alt="Idioma: PT-BR">
-<img src="https://img.shields.io/badge/JOGO-PCSE00790%20v1.00-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="PCSE00790 v1.00">
-<img src="https://img.shields.io/badge/INSTALA%C3%87%C3%83O-rePatch-6f42c1?style=for-the-badge" alt="Instalação via rePatch">
+<a href="https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/"><img src="https://img.shields.io/badge/IDIOMA-PT--BR-009c3b?style=for-the-badge" alt="Idioma: PT-BR"></a>
+<a href="https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/"><img src="https://img.shields.io/badge/JOGO-PCSE00790%20v1.00-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="PCSE00790 v1.00"></a>
+<a href="https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/"><img src="https://img.shields.io/badge/INSTALA%C3%87%C3%83O-rePatch-6f42c1?style=for-the-badge" alt="Instalação via rePatch"></a>
 <br>
-<img src="https://img.shields.io/badge/BASE-PC%20(TRIBO%20GAMER)-f2a900?style=for-the-badge" alt="Base: tradução de PC da Tribo Gamer">
-<img src="https://img.shields.io/badge/PLATAFORMA-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Plataforma: PS Vita">
-<img src="https://img.shields.io/badge/STATUS-EM%20ANDAMENTO-orange?style=for-the-badge" alt="Status: em andamento">
+<a href="https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/"><img src="https://img.shields.io/badge/BASE-PC%20(TRIBO%20GAMER)-f2a900?style=for-the-badge" alt="Base: tradução de PC da Tribo Gamer"></a>
+<a href="https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/"><img src="https://img.shields.io/badge/PLATAFORMA-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Plataforma: PS Vita"></a>
+<a href="https://joao13traducoes.com/2026/07/pc-bastion-tribo-gamer/"><img src="https://img.shields.io/badge/STATUS-EM%20ANDAMENTO-orange?style=for-the-badge" alt="Status: em andamento"></a>
 <br>
 </div>
 
@@ -53,16 +53,13 @@ O pacote de PC usado como base trazia só as legendas. A interface (menus, armas
 <table align="center">
 <tr>
 <td align="center"><a href="docs/screenshots/vita-menu.png"><img src="docs/screenshots/vita-menu.png" alt="Menu principal" width="300"></a><br><sub>Menu principal</sub></td>
-<td align="center"><a href="docs/screenshots/vita-new-game.png"><img src="docs/screenshots/vita-new-game.png" alt="Novo jogo" width="300"></a><br><sub>Novo jogo</sub></td>
 <td align="center"><a href="docs/screenshots/vita-options.png"><img src="docs/screenshots/vita-options.png" alt="Opções" width="300"></a><br><sub>Opções</sub></td>
+<td align="center"><a href="docs/screenshots/vita-bastion.png"><img src="docs/screenshots/vita-bastion.png" alt="Bastion" width="300"></a><br><sub>Bastion</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="docs/screenshots/vita-bastion.png"><img src="docs/screenshots/vita-bastion.png" alt="Bastion" width="300"></a><br><sub>Bastion</sub></td>
 <td align="center"><a href="docs/screenshots/vita-map.png"><img src="docs/screenshots/vita-map.png" alt="Mapa" width="300"></a><br><sub>Mapa</sub></td>
 <td align="center"><a href="docs/screenshots/vita-shop.png"><img src="docs/screenshots/vita-shop.png" alt="Loja" width="300"></a><br><sub>Loja</sub></td>
-</tr>
-<tr>
-<td colspan="3" align="center"><a href="docs/screenshots/vita-loading.png"><img src="docs/screenshots/vita-loading.png" alt="Carregamento" width="300"></a><br><sub>Carregamento</sub></td>
+<td align="center"><a href="docs/screenshots/vita-loading.png"><img src="docs/screenshots/vita-loading.png" alt="Carregamento" width="300"></a><br><sub>Carregamento</sub></td>
 </tr>
 </table>
 
